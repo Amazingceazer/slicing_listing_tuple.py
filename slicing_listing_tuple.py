@@ -41,4 +41,68 @@ print(list5[2:7])
 print(list5[-3:])
 print(list5[-6:-1])
 
+fruits = ["apple", "banana", "mango", "orange"]
 
+#Add "grape" to the end of the list.,
+
+fruits.append("grape")
+print(fruits)
+#Insert "cherry" at index 2.,
+fruits[2] = "cherry"
+print(fruits)
+#Remove "banana" from the list.,
+fruits.remove("banana")
+print(fruits)
+#Replace "orange" with "watermelon".
+fruits[3] = "watermelon"
+print(fruits)
+#Extend the list with ["pear", "kiwi"].
+fruits.insert(0,"pear")
+fruits.insert(1,"kiwi")
+print(fruits)
+
+data = [10,20,30,40,50]
+#append 60 to the list.
+data.append(60)
+print(data)
+#insert 15 at index 1.
+data.insert(1, 15)
+print(data)
+#Remove the first element from the list
+data.remove(10)
+print(data)
+#change the value at index 3 to 45
+data[3] = (45)
+print(data)
+#add [70,80] as a seperate element to the list
+data.append([70,80])
+print(data)
+
+colors = ("red", "blue","green","yellow")
+#convert the tuple to list
+colors = list(colors)
+print(type(colors))
+colors.insert(4, "purple")
+print(colors)
+#replace "blue" with "black"
+colors[2] = "black"
+print(colors)
+#convert back to tuple
+colors = tuple(colors)
+print(type(colors))
+
+number = (1,2,3,4,5)
+#concantinate it with another tuple (6,7,8)
+number1 = (1,2,3,4,5)
+number2 = (6,7,8)
+print(number1 + number2)
+#slice the first four elements from the tuple
+print(number[0:4])
+number = list(number)
+print(type(number))
+#convert to tuple to a list and remove
+number.remove(3)
+print(number)
+#convert back to tuple
+number = tuple(number)
+print(type(number))
